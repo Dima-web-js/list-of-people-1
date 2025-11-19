@@ -1,0 +1,25 @@
+.people-list {
+  width: 100%;
+  max-width: 80rem; // max-w-7xl (1280px)
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem 1rem; // py-8 px-4
+
+  &__search {
+    margin-bottom: 2rem; // mb-8
+  }
+
+  &__loading,
+  &__empty {
+    text-align: center;
+    padding: 3rem 0; // py-12
+    color: #6b7280; // text-gray-500
+  }
+
+  &__error {
+    text-align: center;
+    padding: 3rem 0; // py-12
+    color: #ef4444; // text-red-500
+  }
+}
+

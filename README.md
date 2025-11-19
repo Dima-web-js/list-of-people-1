@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# List of People
 
-## Getting Started
+Проект для отображения списка людей с возможностью поиска и просмотра детальной информации.
 
-First, run the development server:
+## Структура проекта
 
+Проект состоит из двух частей:
+
+- **server** — бэкенд сервер (Fastify)
+- **list-of-people** — фронтенд приложение (Next.js)
+
+## Требования
+
+- Node.js (версия 18 или выше)
+- npm или yarn
+
+## Установка и запуск
+
+### Бэкенд (Server)
+
+1. Перейдите в папку `server`:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd server
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Установите зависимости:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Запустите сервер разработки:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Сервер будет доступен по адресу: [http://localhost:3001](http://localhost:3001)
 
-## Learn More
+### Фронтенд (List of People)
 
-To learn more about Next.js, take a look at the following resources:
+1. Перейдите в папку `list-of-people`:
+```bash
+cd list-of-people
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. Установите зависимости:
+```bash
+npm install
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. Запустите приложение разработки:
+```bash
+npm run dev
+```
 
-## Deploy on Vercel
+Приложение будет доступно по адресу: [http://localhost:3000](http://localhost:3000)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Порты
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Фронтенд**: `http://localhost:3000`
+- **Бэкенд**: `http://localhost:3001`
+
+## Технологии
+
+### Бэкенд
+- Fastify — веб-фреймворк
+- TypeScript
+- CORS для кросс-доменных запросов
+
+### Фронтенд
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- SCSS
+
+## Скрипты
+
+### Server
+- `npm run dev` — запуск сервера в режиме разработки
+- `npm run build` — сборка проекта
+- `npm run start` — запуск production версии
+- `npm run docker:build` — сборка Docker образа
+- `npm run docker:up` — запуск контейнера
+- `npm run docker:stop` — остановка контейнера
+
+### Frontend
+- `npm run dev` — запуск в режиме разработки
+- `npm run build` — сборка production версии
+- `npm run start` — запуск production версии
+- `npm run lint` — проверка кода линтером
+
+## Особенности
+
+- Поиск людей по имени
+- Модальное окно с детальной информацией о человеке
+- Адаптивный дизайн
+- Блокировка скролла при открытии модального окна
+- Оптимизированная работа со скроллбаром
+
